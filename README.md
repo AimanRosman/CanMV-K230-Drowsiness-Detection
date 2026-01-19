@@ -10,6 +10,10 @@ A real-time drowsiness detection system running on the Cannaan K230 AI accelerat
 - **Detection Alert**: Alerts when eyes are not detected (e.g., camera obstruction or looking completely away).
 - **-90 Degree Rotation**: Designed for a vertically mounted camera sensor (or rotated display).
 
+## Preview
+
+Check out the demo video on LinkedIn: [CanMV K230 Drowsiness Detection Demo](https://www.linkedin.com/posts/aiman-rosman-112b99302_canmv-k230-computervision-activity-7403364074580877313-Dm4b?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE1q-l4Bcid-9jS3ECHpZZi2SfeVB3T-Oik)
+
 ## Hardware Requirements
 
 - **CanMV K230 Board** (Kendryte K230)
