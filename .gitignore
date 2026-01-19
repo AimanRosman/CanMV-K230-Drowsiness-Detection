@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code
+.vscode/
+
+# K230 / KModel files (if large and not tracked)
+# *.kmodel
+# *.bin
+
+# System
+.DS_Store
+Thumbs.db
+
+# Virtual Environment
+venv/
+env/
